@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MockBankingApplication.Auth/MockBankingApplication.Auth.csproj" Id="af9a1958-e235-4616-bf46-55fce9901b5d" />
+  <Project Path="MockBankingApplication.Banking/MockBankingApplication.Banking.csproj" />
+  <Project Path="MockBankingApplication.Gateway/MockBankingApplication.Gateway.csproj" Id="93918c32-4646-405f-b53c-55452c075224" />
+</Solution>
